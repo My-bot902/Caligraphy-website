@@ -343,10 +343,30 @@
 <p class="text-on-surface-variant max-w-[200px] leading-relaxed">
                     Muhala Qai'm Wala near Chor Shah Darbar, Muzaffargarh, Pakistan
                 </p>
-<div class="flex items-center gap-2 justify-center md:justify-start text-primary-container">
-<span class="material-symbols-outlined text-sm">call</span>
-<span class="">+92 308 3878123</span>
+<!-- Main Container -->
+<div class="flex flex-col gap-3 md:items-start text-primary-container">
+    
+    <!-- 1st Number: Simple Call -->
+    <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-sm">call</span>
+        <a href="tel:+923083878123" class="text-on-surface-variant hover:underline">+92 308 3878123</a>
+    </div>
+
+    <!-- 2nd Number: WhatsApp -->
+    <div class="flex items-center gap-2">
+        <!-- WhatsApp text ki jagah material icon ya standard format -->
+        <span class="material-symbols-outlined text-sm text-green-500">chat</span>
+        <a href="https://wa.me" target="_blank" class="text-on-surface-variant hover:text-green-400 transition-colors">+92 300 6864494 (WhatsApp)</a>
+    </div>
+
+    <!-- 3rd Number: WhatsApp -->
+    <div class="flex items-center gap-2">
+        <span class="material-symbols-outlined text-sm text-green-500">chat</span>
+        <a href="https://wa.me" target="_blank" class="text-on-surface-variant hover:text-green-400 transition-colors">+92 310 6195050 (WhatsApp)</a>
+    </div>
+
 </div>
+
 </div>
 <div class="space-y-4">
 <h4 class="font-label-md text-primary uppercase tracking-widest">Quick Links</h4>
@@ -419,7 +439,15 @@
 
         // Start typewriter
         document.addEventListener('DOMContentLoaded', () => type());
+        
     </script>
+    <script>
+    // Page mukammal load hone par alert chalay ga
+    window.addEventListener('DOMContentLoaded', () => {
+        alert("Khushamdeed! Hamare courses abhi taiyar ho rahe hain aur jald hi launch honge. Stay tuned!");
+    });
+</script>
+
 
 
 </body></html>
